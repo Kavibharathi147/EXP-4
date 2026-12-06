@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |KAVIBHARATHI C | **Reg. No.:** |26019002 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |23-10-2026 | **Batch / Section:** |2026-AIDS |
 
 ---
 
