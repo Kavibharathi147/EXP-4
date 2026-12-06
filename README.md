@@ -2,7 +2,7 @@
 
 | **Name:** |KAVIBHARATHI C | **Reg. No.:** |26019002 |
 |---|---|---|---|
-| **Date:** |23-10-2026 | **Batch / Section:** |2026-AIDS |
+| **Date:** |13-11-2026 | **Batch / Section:** |2026-AIDS |
 
 ---
 
